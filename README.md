@@ -1,3 +1,5 @@
+> **Support independent research (one-time or monthly):** [Sponsor on GitHub Sponsors](https://github.com/sponsors/staccDOTsol)
+
 # Erdős Problem 409: Unconditional `F(n) <= sqrt(n)` in Zero-Import Lean 4
 
 This repository gives standalone, zero-import Lean `4.37.1` formalizations proving unconditional explicit `O(sqrt(n))` upper bounds on the stopping time `F(n)` of the Erdős Problem 409 iteration `n |-> phi(n) + 1` until a prime is reached:
